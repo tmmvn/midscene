@@ -83,8 +83,8 @@
     "langsmith": "0.10.2",
     "openai": "4.81.0",
     "socks-proxy-agent": "8.0.4",
-    "zod": "3.24.3",
-    "semver": "7.5.2",
+    "zod": "4.6.6",
+    "semver": "7.8.6",
     "js-yaml": "4.3.2"
   },
   "devDependencies": {
